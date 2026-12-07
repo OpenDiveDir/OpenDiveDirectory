@@ -1,12 +1,14 @@
 services:
-  open-dive-directory:
-    image: node:24
-    container_name: open-dive-directory
-    working_dir: /srv/odd
+  opendivedir:
+    image: node:26
+
+    container_name: opendivedir
+
+    working_dir: /srv/opendivedir
     volumes:
       - type: bind
         source: .
-        target: /srv/odd
+        target: /srv/opendivedir
 
       - type: volume
         source: shell-home
@@ -15,9 +17,12 @@ services:
       - type: volume
         source: cache
         target: /usr/local/cache
+
     ports:
-      - 8080:8080
-    command: npm run server
+      - 5173:5173
+
+    # command: npm run server
+    command: tail -f /dev/null
 
 volumes:
   cache:

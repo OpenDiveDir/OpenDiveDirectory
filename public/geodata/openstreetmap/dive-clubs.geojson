@@ -9,6 +9,7 @@
         "building": "yes",
         "club": "scuba_diving",
         "name": "Maison de la plongée",
+        "name:br": "Ti ar Splujerezh",
         "operator": "Club Subaquatique de l'Atlantide",
         "source": "cadastre-dgi-fr source : PaysDeBrest - 20100329",
         "id": "way/53715936"
@@ -204,6 +205,10 @@
               49.2737786
             ],
             [
+              8.4932406,
+              49.2737188
+            ],
+            [
               8.4932222,
               49.273684
             ],
@@ -228,12 +233,16 @@
               49.2729382
             ],
             [
-              8.4926737,
-              49.2727736
+              8.4926829,
+              49.2727683
             ],
             [
-              8.492596,
-              49.2727132
+              8.4926477,
+              49.2727405
+            ],
+            [
+              8.4926021,
+              49.2727045
             ],
             [
               8.4924686,
@@ -252,12 +261,28 @@
               49.2727564
             ],
             [
+              8.4933737,
+              49.2729784
+            ],
+            [
+              8.4934311,
+              49.2730546
+            ],
+            [
               8.4935472,
               49.2732089
             ],
             [
               8.4937404,
               49.2734889
+            ],
+            [
+              8.4935897,
+              49.2736027
+            ],
+            [
+              8.4935657,
+              49.2736209
             ],
             [
               8.4935365,
@@ -290,7 +315,7 @@
         "leisure": "sports_centre",
         "name": "Rosen Aquatic & Fitness Center",
         "not:brand:wikidata": "Q157169",
-        "opening_hours": "Mo-Fr 05-21:00; Sa-Su 08:00-16:00",
+        "opening_hours": "Mo-Fr 17:00-21:00; Sa-Su 08:00-16:00",
         "phone": "+1-407-996-3444",
         "source:addr:housenumber": "Orange County GIS data",
         "sport": "swimming",
@@ -653,6 +678,11 @@
       "type": "Feature",
       "id": "way/318772261",
       "properties": {
+        "addr:city": "Domat/Ems",
+        "addr:country": "CH",
+        "addr:housenumber": "6",
+        "addr:postcode": "7013",
+        "addr:street": "Vial",
         "building": "yes",
         "club": "scuba_diving",
         "name": "Clubhaus Tauchclub Orca",
@@ -665,24 +695,24 @@
         "coordinates": [
           [
             [
-              9.4321012,
-              46.8298126
+              9.4322656,
+              46.8297786
             ],
             [
-              9.4321225,
-              46.8297593
+              9.4322364,
+              46.8298459
             ],
             [
-              9.4322626,
-              46.8297856
+              9.4321017,
+              46.8298185
             ],
             [
-              9.4322412,
-              46.8298389
+              9.432131,
+              46.8297512
             ],
             [
-              9.4321012,
-              46.8298126
+              9.4322656,
+              46.8297786
             ]
           ]
         ]
@@ -1591,12 +1621,14 @@
       "type": "Feature",
       "id": "node/663870622",
       "properties": {
+        "addr:city": "Wilhelmshaven",
+        "addr:country": "DE",
         "addr:housenumber": "15",
+        "addr:postcode": "26382",
         "addr:street": "Henschelstraße",
         "club": "scuba_diving",
         "name": "Banter See - UWC Heim",
         "scuba_diving:divespot": "yes",
-        "source": "www.google.de",
         "sport": "scuba_diving",
         "website": "https://www.uwc-manta.de/",
         "id": "node/663870622"
@@ -1760,8 +1792,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -21.9318303,
-          64.1219324
+          -21.9309961,
+          64.1224527
         ]
       }
     },
@@ -1852,6 +1884,40 @@
         "coordinates": [
           3.182251,
           51.1898923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5017720023",
+      "properties": {
+        "addr:city": "Cambrils",
+        "addr:housenumber": "38",
+        "addr:postcode": "43850",
+        "addr:street": "Avinguda de la Diputació",
+        "addr:unit": "2",
+        "check_date": "2026-09-06",
+        "club": "scuba_diving",
+        "contact:facebook": "https://es-es.facebook.com/glupsdiving/",
+        "contact:twitter": "GLUPSDIVING",
+        "email": "buceo@glupsdiving.com",
+        "mobile": "+34 605 820 107",
+        "name": "Glups Diving",
+        "opening_hours": "Mo-Sa 09:00-20:00; Su 09:00-14:00, 17:00-19:00",
+        "phone": "+34 977 79 18 28",
+        "sport": "scuba_diving",
+        "start_date": "1998",
+        "website": "https://glupsdiving.com/",
+        "wheelchair": "limited",
+        "wheelchair:description": "Entrant-hi des dol vorera de l'Av.Diputació hi ha unes escales sense rampa. Aquestes escales es poden salvar a través d'un parell de rampes que hi ha al C/N.Sra. del Pilar, però es força tomb... A més, hi ha un petit escaló just abans d'entrar al local.",
+        "wheelchair:description:ca": "Entrant-hi des dol vorera de l'Av.Diputació hi ha unes escales sense rampa. Aquestes escales es poden salvar a través d'un parell de rampes que hi ha al C/N.Sra. del Pilar, però es força tomb... A més, hi ha un petit escaló just abans d'entrar al local.",
+        "id": "node/5017720023"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.0780043,
+          41.0649409
         ]
       }
     },
@@ -2207,7 +2273,6 @@
         "scuba_diving:air_filling": "yes",
         "scuba_diving:courses": "yes",
         "scuba_diving:divespot": "yes",
-        "scuba_diving:hobby": "yes",
         "scuba_diving:rental": "yes",
         "sport": "scuba_diving",
         "website": "https://www.asdposidoniasub.it",
@@ -2524,7 +2589,7 @@
         "club": "scuba_diving",
         "contact:email": "info@dive48rivieramaya.com",
         "contact:instagram": "https://www.instagram.com/dive48rivieramaya",
-        "contact:phone": "+52 984 179 335",
+        "contact:phone": "+52 984 179 3350",
         "contact:website": "https://dive48rivieramaya.com/",
         "name": "Dive48",
         "opening_hours": "Mo-Fr 09:00-19:00; Sa,Su,PH off",
@@ -2569,38 +2634,10 @@
     },
     {
       "type": "Feature",
-      "id": "node/13464956492",
-      "properties": {
-        "amenity": "school",
-        "club": "scuba_diving",
-        "contact:email": "inspiredivingplaya@gmail.com",
-        "contact:facebook": "100087782034974",
-        "contact:instagram": "inspirediving",
-        "contact:phone": "+52 984 166 6660",
-        "contact:tripadvisor": "https://www.tripadvisor.com/Attraction_Review-g150812-d26139398-Reviews-Inspire_Diving_Playa_Del_Carmen-Playa_del_Carmen_Yucatan_Peninsula.html",
-        "contact:website": "https://www.inspiredivingscuba.com/",
-        "contact:whatsapp": "+52 984 166 6660",
-        "description": "Private dive training, ocean / cavern / cave guiding, custom emergency response courses for divers; prioritizing safety and quality diving",
-        "description:es": "Entrenamiento privado de buceo, guías en mar, cavernas y cuevas, cursos personalizados de respuesta a emergencias para buzos; priorizando la seguridad y la calidad del buceo",
-        "name": "Inspire Diving",
-        "official_name": "Inspire Diving Playa del Carmen",
-        "opening_hours": "24/7",
-        "sport": "scuba_diving",
-        "id": "node/13464956492"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.0809653,
-          20.6278341
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "node/13464979578",
       "properties": {
         "amenity": "school",
+        "check_date": "2026-10-08",
         "club": "scuba_diving",
         "contact:email": "puravidadivingplayadelcarmen@gmail.com",
         "contact:facebook": "puravidadivingplayadelcarmen",
@@ -2621,6 +2658,46 @@
         "coordinates": [
           -87.0764305,
           20.6279601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14028834779",
+      "properties": {
+        "club": "scuba_diving",
+        "name": "Tauchsportgemeinschaft Lörrach-Weil am Rhein e.V.",
+        "panoramax": "246c73d4-d291-45d5-870f-bbf5bbc4d8ea",
+        "website": "https://www.tsg-loerrach.de",
+        "id": "node/14028834779"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.6577663,
+          47.6166636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14456585969",
+      "properties": {
+        "club": "scuba_diving",
+        "contact:facebook": "https://www.facebook.com/perlendyk",
+        "contact:instagram": "https://www.instagram.com/perlendyk",
+        "email": "kontakt@perlen.dk",
+        "name": "Herning Sportsdykkerklub Perlen",
+        "phone": "+45 20 47 96 59",
+        "start_date": "1969",
+        "website": "https://perlen.dk",
+        "id": "node/14456585969"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.967623,
+          56.1528143
         ]
       }
     }

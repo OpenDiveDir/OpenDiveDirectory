@@ -1,0 +1,283 @@
+{
+    "version": 8,
+    "glyphs": "https://fonts.openmaptiles.org/{fontstack}/{range}.pbf",
+
+    "sources": {
+        "ne:110m:lakes": {
+            "type": "geojson",
+            "data": "/geodata/naturalearth/ne_110m_lakes.geojson"
+        },
+        "ne:110m:land": {
+            "type": "geojson",
+            "data": "/geodata/naturalearth/ne_110m_land.geojson"
+        },
+
+        "ne:50m:lakes": {
+            "type": "geojson",
+            "data": "/geodata/naturalearth/ne_50m_lakes.geojson"
+        },
+        "ne:50m:land": {
+            "type": "geojson",
+            "data": "/geodata/naturalearth/ne_50m_land.geojson"
+        },
+
+       "ne:10m:islands": {
+            "type": "geojson",
+            "data": "/geodata/naturalearth/ne_10m_minor_islands.geojson"
+        },
+        "ne:10m:lakes": {
+            "type": "geojson",
+            "data": "/geodata/naturalearth/ne_10m_lakes.geojson"
+        },
+        "ne:10m:land": {
+            "type": "geojson",
+            "data": "/geodata/naturalearth/ne_10m_land.geojson"
+        },
+       "ne:10m:reefs": {
+            "type": "geojson",
+            "data": "/geodata/naturalearth/ne_10m_reefs.geojson"
+        },
+        "ne:shallow:10m": {
+            "type": "geojson",
+            "data": "/geodata/naturalearth/ne_10m_bathymetry_L_0.geojson"
+        },
+
+        "osm:dive-centers": {
+            "type": "geojson",
+            "data": "/geodata/openstreetmap/dive-centers.geojson",
+            "attribution": "© <a href='https://openstreetmap.org/copyright'>OpenStreetMap</a> | shared under the <a href='https://opendatacommons.org/licenses/odbl/1.0/'>Open Database License (ODbL)</a>."        
+        },
+        "osm:dive-clubs": {
+            "type": "geojson",
+            "data": "/geodata/openstreetmap/dive-clubs.geojson"
+        },
+        "osm:dive-sites": {
+            "type": "geojson",
+            "data": "/geodata/openstreetmap/dive-sites.geojson"
+        },
+        "osm:harbors": {
+            "type": "geojson",
+            "data": "/geodata/openstreetmap/harbors.geojson"
+        },
+        "osm:hyperbaric-chambers": {
+            "type": "geojson",
+            "data": "/geodata/openstreetmap/hyperbaric-chambers.geojson"
+        }
+    },
+
+    "layers": [
+        {
+            "id": "ne:110m:land",
+            "source": "ne:110m:land",
+            "minzoom": 0,
+            "maxzoom": 2,
+            "type": "fill",
+            "paint": {
+                "fill-color": "#000",
+                "fill-opacity": 0.8,
+                "fill-outline-color": "#141"
+            }
+        },
+        {
+            "id": "ne:50m:land",
+            "source": "ne:50m:land",
+            "minzoom": 2,
+            "maxzoom": 6,
+            "type": "fill",
+            "paint": {
+                "fill-color": "#000",
+                "fill-opacity": 0.8,
+                "fill-outline-color": "#141"
+            }
+        },
+        {
+            "id": "ne:10m:land",
+            "source": "ne:10m:land",
+            "minzoom": 4,
+            "maxzoom": 24,
+            "type": "fill",
+            "paint": {
+                "fill-color": "#000",
+                "fill-opacity": 0.8,
+                "fill-outline-color": "#141"
+            }
+        },
+        
+        
+        {
+            "id": "ne:110m:lakes",
+            "source": "ne:110m:lakes",
+            "minzoom": 0,
+            "maxzoom": 2,
+            "type": "fill",
+            "paint": {
+                "fill-color": "#47a",
+                "fill-outline-color": "#22a"
+            }
+        },
+        {
+            "id": "ne:50m:lakes",
+            "source": "ne:50m:lakes",
+            "minzoom": 2,
+            "maxzoom": 5,
+            "type": "fill",
+            "paint": {
+                "fill-color": "#47a",
+                "fill-outline-color": "#22a"
+            }
+        },
+        {
+            "id": "ne:10m:lakes",
+            "source": "ne:10m:lakes",
+            "minzoom": 5,
+            "maxzoom": 24,
+            "type": "fill",
+            "paint": {
+                "fill-color": "#47a",
+                "fill-outline-color": "#22a"
+            }
+        },
+
+        {
+            "id": "ne:10m:islands",
+            "source": "ne:10m:islands",
+            "minzoom": 0,
+            "maxzoom": 24,
+            "type": "fill",
+            "paint": {
+                "fill-color": "#000",
+                "fill-outline-color": "#141"
+            }
+        },
+
+        {
+            "id": "ne:10m:reefs",
+            "source": "ne:10m:reefs",
+            "minzoom": 1,
+            "maxzoom": 24,
+            "type": "fill",
+            "paint": {
+                "fill-color": "#333",
+                "fill-opacity": 0.5
+            }
+        },
+        {
+            "id": "osm:dive-clubs:point",
+            "source": "osm:dive-clubs",
+            "minzoom": 4,
+            "filter": [
+                "==",
+                [
+                    "geometry-type"
+                ],
+                "Point"
+            ],
+            "type": "circle",
+            "paint": {
+                "circle-opacity": 0,
+                "circle-stroke-width": 1,
+                "circle-stroke-color": "#00f",
+                "circle-radius": 3
+            }
+        },
+        {
+            "id": "osm:dive-centers:label",
+            "source": "osm:dive-centers",
+            "minzoom": 7,
+            "type": "symbol",
+            "layout": {
+                "text-field": ["get", "name"],
+                "text-font": ["Open Sans Regular"],
+                "text-size": [
+                    "interpolate", ["linear"], ["zoom"],
+                    7, 20,
+                    8, 30
+                ],
+                "text-justify": "auto",
+                "text-radial-offset": 0.5,
+                "text-variable-anchor": ["left", "right", "top", "bottom"]
+            },
+            "paint": {
+                "text-color": "#E2A499"
+            }
+        },
+        {
+            "id": "osm:dive-centers:point",
+            "source": "osm:dive-centers",
+            "minzoom": 4,
+            "filter": [
+                "==",
+                [
+                    "geometry-type"
+                ],
+                "Point"
+            ],
+            "type": "circle",
+            "paint": {
+                "circle-opacity": 0,
+                "circle-stroke-width": 1,
+                "circle-stroke-color": "#fbb",
+                "circle-radius": 3
+            }
+        },
+        {
+            "id": "osm:hyperbaric-chambers:point",
+            "source": "osm:hyperbaric-chambers",
+            "minzoom": 3,
+            "filter": [
+                "==",
+                [
+                    "geometry-type"
+                ],
+                "Point"
+            ],
+            "type": "circle",
+            "paint": {
+                "circle-opacity": 0,
+                "circle-stroke-width": 1,
+                "circle-stroke-color": "#fff",
+                "circle-radius": 3
+            }
+        },
+        {
+            "id": "osm:dive-sites:label",
+            "source": "osm:dive-sites",
+            "minzoom": 7,
+            "type": "symbol",
+            "layout": {
+                "text-field": ["get", "name"],
+                "text-font": ["Open Sans Regular"],
+                "text-size": [
+                    "interpolate", ["linear"], ["zoom"],
+                    7, 20,
+                    8, 30
+                ],
+                "text-justify": "auto",
+                "text-radial-offset": 0.5,
+                "text-variable-anchor": ["left", "right", "top", "bottom"]
+            },
+            "paint": {
+                "text-color": "rgba(180, 240, 180, 1)"
+            }
+        },
+        {
+            "id": "osm:dive-sites:point",
+            "source": "osm:dive-sites",
+            "minzoom": 4,
+            "filter": [
+                "==",
+                [
+                    "geometry-type"
+                ],
+                "Point"
+            ],
+            "type": "circle",
+            "paint": {
+                "circle-opacity": 0,
+                "circle-stroke-width": 1,
+                "circle-stroke-color": "#ccc",
+                "circle-radius": 3
+            }
+        }
+    ]
+}

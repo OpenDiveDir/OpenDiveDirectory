@@ -11,6 +11,7 @@
         "contact:website": "sharmih.webs.com",
         "healthcare": "hyperbaric_chamber",
         "source": "Bing",
+        "wikidata": "Q15276986",
         "id": "way/92967919"
       },
       "geometry": {
@@ -392,8 +393,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          33.8221995,
-          27.1921929
+          33.8222089,
+          27.1921416
         ]
       }
     },
